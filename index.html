@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id" data-tema="terang">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>EdGas by yipsstudio — Belajar Google Apps Script dari Nol</title>
+  <meta name="description" content="Portal belajar Google Apps Script untuk pemula: kelas video terstruktur, bootcamp live, sertifikat, template & PRD, dan Skill AI.">
+  <meta name="theme-color" content="#2563EB">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="EdGas">
+  <meta property="og:title" content="EdGas by yipsstudio">
+  <meta property="og:description" content="Kuasai Google Apps Script dari nol. Video terstruktur, bootcamp live, dan sertifikat.">
+  <meta property="og:image" content="./img/hero.jpg">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" href="./icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://script.google.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0..1,0&display=block">
+  <link rel="stylesheet" href="./css/app.css?v=1.0.0">
+  <script>try{var t=localStorage.getItem('edg_tema');t=t?JSON.parse(t):(matchMedia('(prefers-color-scheme: dark)').matches?'gelap':'terang');document.documentElement.setAttribute('data-tema',t);}catch(e){}</script>
+</head>
+<body>
+  <div class="bilah-muat" id="bilahMuat" aria-hidden="true"></div>
+  <div id="app">
+    <div style="min-height:100vh;display:grid;place-items:center">
+      <div style="text-align:center">
+        <div class="logo-ikon" style="width:56px;height:56px;border-radius:16px;margin:0 auto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="width:30px;height:30px"><path d="M8 7l-5 5 5 5"/><path d="M16 7l5 5-5 5"/><path d="M13.5 4l-3 16"/></svg></div>
+        <p style="margin-top:14px;color:#64748B;font-weight:600">Memuat EdGas…</p>
+      </div>
+    </div>
+  </div>
+  <div class="toast-wadah" id="toasts" aria-live="polite"></div>
+  <noscript><p style="padding:24px;text-align:center">Aktifkan JavaScript untuk memakai EdGas.</p></noscript>
+
+  <script src="./js/config.js?v=1.0.0"></script>
+  <script src="./js/core.js?v=1.0.0"></script>
+  <script src="./js/halaman.js?v=1.0.0"></script>
+  <script src="./js/admin.js?v=1.0.0"></script>
+  <script>mulaiAplikasi();</script>
+</body>
+</html>
